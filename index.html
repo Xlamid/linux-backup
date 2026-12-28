@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="linux-backup is a personal, non-commercial tool that creates encrypted backups of its owner's files in the owner's own Google Drive.">
+  <title>linux-backup</title>
+  <style>
+    :root {
+      --bg: #fbfaf7;
+      --text: #23221f;
+      --muted: #5f5c55;
+      --line: #dedbd2;
+      --link: #1d5c4a;
+      --focus: #b35c00;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0 auto;
+      max-width: 42rem;
+      padding: 2rem 1.25rem 3rem;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.6;
+      overflow-wrap: break-word;
+    }
+    header { border-bottom: 1px solid var(--line); margin-bottom: 1.5rem; }
+    footer { border-top: 1px solid var(--line); margin-top: 2.5rem; color: var(--muted); font-size: 0.9375rem; }
+    h1 { margin: 0 0 0.75rem; font-size: 1.875rem; line-height: 1.25; }
+    h2 { margin: 2rem 0 0.5rem; font-size: 1.25rem; line-height: 1.35; }
+    code { font-size: 0.9em; overflow-wrap: anywhere; }
+    a { color: var(--link); text-underline-offset: 0.15em; }
+    a:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 2px; }
+    .policy-link {
+      display: inline-block;
+      padding: 0.6rem 1rem;
+      border: 2px solid var(--link);
+      border-radius: 0.375rem;
+      font-weight: 600;
+    }
+  </style>
+  <style media="(prefers-color-scheme: dark)">
+    :root {
+      --bg: #181917;
+      --text: #e6e4de;
+      --muted: #aaa79e;
+      --line: #383a35;
+      --link: #86cdb6;
+      --focus: #ffb55c;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>linux-backup</h1>
+    <p>A personal, non-commercial tool that creates encrypted backup copies of its owner's files from the owner's own computer to the owner's own Google Drive.</p>
+  </header>
+
+  <main>
+    <h2>About the tool</h2>
+    <p>linux-backup is built on the open-source programs <a href="https://restic.net">restic</a> and <a href="https://rclone.org">rclone</a>. The developer is the only intended user. There is no public service, no sign-up and no server.</p>
+
+    <h2>Why it needs access to Google</h2>
+    <p>linux-backup requests the following Google Drive scope:</p>
+    <p><code>https://www.googleapis.com/auth/drive.file</code></p>
+    <p>It uses this access to create, read, update and delete only the files that the app itself created. It cannot see any other files in Google Drive.</p>
+
+    <h2>Privacy</h2>
+    <p><a class="policy-link" href="privacy.html">Privacy Policy</a></p>
+  </main>
+
+  <footer>
+    <p>linux-backup is not affiliated with or endorsed by Google. It is not a product of the restic or rclone projects.</p>
+    <p>Linux is a registered trademark of Linus Torvalds; this tool is not affiliated with the Linux Foundation.</p>
+  </footer>
+</body>
+</html>
